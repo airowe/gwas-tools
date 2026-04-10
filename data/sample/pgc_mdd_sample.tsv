@@ -1,0 +1,7 @@
+trait	study	snpid	chr	bp	effect_allele	other_allele	beta_or_or	se	pval	info	source_file	genome_build
+mdd	pgc_mdd_2026	rs10001	1	10123	A	G	1.03	0.02	0.000002	0.99	pgc_mdd_sample.tsv	GRCh38
+mdd	pgc_mdd_2026	rs10002	1	20345	C	T	0.97	0.03	0.012	0.95	pgc_mdd_sample.tsv	GRCh38
+mdd	pgc_mdd_2026	rs10003	2	99881	G	A	1.08	0.04	0.0000007	0.97	pgc_mdd_sample.tsv	GRCh38
+mdd	pgc_mdd_2026	rs10004	10	455501	T	C	1.01	0.01	0.11	0.92	pgc_mdd_sample.tsv	GRCh38
+mdd	pgc_mdd_2026	rs10005	X	912340	A	C	0.94	0.02	0.00031	0.90	pgc_mdd_sample.tsv	GRCh38
+
